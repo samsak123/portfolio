@@ -1,5 +1,7 @@
 # Samsak Alae Eddine — portfolio
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24785396.svg)](https://doi.org/10.5281/zenodo.24785396)
+
 A small personal portfolio for Samsak Alae Eddine, a computer science student at Hubei University of Technology.
 
 Live site: https://samsak123.github.io/portfolio/
@@ -28,5 +30,8 @@ documentation. The [portrait has separate rights](assets/PHOTO-RIGHTS.md) and
 is not covered by the MIT license. The portrait and biographical details are
 intended for this public portfolio and the proposed archive.
 
-The proposed citation details are in [CITATION.cff](CITATION.cff). A DOI will
-be added here only after a published Zenodo record and doi.org verification.
+The verified `v0.1.0` source archive is available as a
+[Zenodo record](https://zenodo.org/records/24785396) with version DOI
+[10.5281/zenodo.24785396](https://doi.org/10.5281/zenodo.24785396).
+Citation details are in [CITATION.cff](CITATION.cff). The DOI identifies this
+educational portfolio release, not a peer-reviewed research publication.

@@ -3,6 +3,8 @@ message: "If you refer to this educational portfolio website, please cite this s
 title: "Samsak Alae Eddine personal portfolio website"
 type: software
 version: 0.1.0
+date-released: 2026-12-03
+doi: 10.5281/zenodo.24785396
 abstract: "A static HTML and CSS personal portfolio created during a Git and GitHub graduation internship. It presents biographical information and links to related practice repositories. The portrait is included by permission and is excluded from the MIT license."
 authors:
   - family-names: Samsak
