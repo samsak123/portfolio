@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you refer to this educational portfolio website, please cite this software release. It is not a peer-reviewed research publication."
+title: "Samsak Alae Eddine personal portfolio website"
+type: software
+version: 0.1.0
+abstract: "A static HTML and CSS personal portfolio created during a Git and GitHub graduation internship. It presents biographical information and links to related practice repositories."
+authors:
+  - family-names: Samsak
+    given-names: Alae Eddine
+    affiliation: Hubei University of Technology
+license: MIT
+repository-code: "https://github.com/samsak123/portfolio"
+url: "https://samsak123.github.io/portfolio/"
+keywords:
+  - personal portfolio
+  - web development
+  - educational software
