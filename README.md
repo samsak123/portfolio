@@ -9,7 +9,7 @@ The site is static HTML and CSS. Open `index.html` locally to preview it. The po
 ## About
 
 - Moroccan computer science student at Hubei University of Technology since 2022
-- Interested in open source, machine learning, web development, and gaming
+- Interested in open source, machine learning, web development, gaming, and sports
 - Background in mobile-device sales with Chinese companies serving international customers
 - Arabic, English, and French fluent; Chinese intermediate (HSK 4)
 
