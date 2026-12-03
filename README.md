@@ -4,6 +4,8 @@ A small personal portfolio for Samsak Alae Eddine, a computer science student at
 
 Live site: https://samsak123.github.io/portfolio/
 
+Portfolio wiki page: https://github.com/samsak123/hello-world/wiki/Portfolio
+
 The site is static HTML and CSS. Open `index.html` locally to preview it. The portrait in `assets/` was supplied for this portfolio.
 
 ## About
